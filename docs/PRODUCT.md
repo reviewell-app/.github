@@ -1,29 +1,45 @@
 # Reviewell — service and product overview
 
-[Start a free Google review check](https://www.reviewell.com/#check) · [Google review removal](https://www.reviewell.com/google-review-removal) · [Pricing](https://www.reviewell.com/pricing)
+[Check my review — free](https://www.reviewell.com/#check) · [Free review scan](https://www.reviewell.com/review-scan) · [Pricing](https://www.reviewell.com/pricing) · [Nederlands](https://www.reviewell.com/nl)
 
-## Main commercial service
+## Main service: review removal, no removal no fee
 
-Reviewell helps businesses assess and pursue removal requests for Google reviews that may breach platform rules. The starting point is a free eligibility check: the review URL, the business's explanation and relevant context.
+Reviewell BV gets reviews removed from **Google** (Maps and Business Profile), **Trustpilot** and **Airbnb** when they break the platform's own rules: fake or not based on a genuine experience, written under a conflict of interest, abusive, off-topic, exposing personal data, or part of an extortion attempt. Requests are filed through each platform's own reporting and appeal routes.
 
-The service is relevant to suspected fake reviews, possible conflicts of interest, coordinated attacks and abusive or inappropriate content. Each case needs its own factual assessment. A removal outcome is decided by the review platform and cannot be guaranteed.
+The commercial rule is simple: a free check by a person, one fixed price per review agreed before any work starts, and that price only becomes due once the removal is confirmed. Genuine criticism is not a removal ground, and the platform makes the final decision.
 
-## The customer journey
+| Option | Price (excl. VAT) |
+| :--- | :--- |
+| Standard — one review with an evidenced policy ground | From €99 per removed review |
+| Several reviews — from 5 reviews in one request | −20% per review |
+| Urgent — same-business-day filing for requests before 15:00 | +€49 per review |
+| Complex — lots of evidence, several appeal rounds, a legal angle | Fixed quote upfront |
 
-1. **Free check:** share the review and describe the concern.
-2. **Assessment:** establish the facts, identify the possible route and request relevant evidence.
-3. **Agreed scope:** understand what work is proposed and the applicable commercial terms.
-4. **Casework:** prepare the record and follow the agreed next steps.
-5. **Follow-up:** keep the client informed and record the platform response or other outcome.
+**30-day re-post guarantee:** a removal only counts if the review stays gone for 30 days. If the same reviewer re-posts about the same experience within 30 days, Reviewell handles it again at no cost, or refunds the fee. The current terms are on the [pricing page](https://www.reviewell.com/pricing) and in the [engagement policy](https://www.reviewell.com/engagement-policy).
 
-Current service options and prices are maintained on the [pricing page](https://www.reviewell.com/pricing).
+## The client journey
 
-## Broader services
+1. **Send the review** — a link, or just the business name ("find it for me"). No account, no password.
+2. **Free check** — a specialist checks the review against the platform's rules, usually within one business day. Either a fixed price, or an honest "no route".
+3. **We file and follow up** — a policy-based request with matching evidence, plus every follow-up and appeal the platform allows. The client follows the case through a personal link in their email.
+4. **Removed? Then you pay.** — the removal is checked on the review link and the public page at two moments at least 24 hours apart before the invoice is sent. Still online means nothing is owed.
 
-The website also presents routes for fake profiles and websites, harmful photos or video, personal-data concerns, news and reputation issues and copyright-related content. Reputation audits and Google Business Profile optimisation are additional services. See [all services](https://www.reviewell.com/services) for the current scope.
+## Supporting services
+
+- **Free review scan** — enter a business name and see which negative Google reviews may break Google's rules, and the rating without them. A first signal, always checked by a person before anything is filed.
+- **Content removal and privacy** — fake profiles, harmful photos or video, deepfakes, articles, personal data and search results. Free assessment and a fixed quote (not no-cure-no-pay). See [all services](https://www.reviewell.com/services).
+- **Reputation audit** — an overview of what is online about a business and what to tackle first. See [reputation audit](https://www.reviewell.com/reputation-audit).
+- **Partner programme** — agencies and consultants refer clients and earn a commission on paid removals. See [partners](https://www.reviewell.com/partners).
+- **Review monitoring** — daily checks of new Google reviews via Google's Business Profile API. Announced as *planned*, not yet live; see [review monitoring](https://www.reviewell.com/review-monitoring).
+
+## How we work
+
+Every review is checked by a person before anything is filed; automated tools may draft a suggestion but never decide. Reviewell never mass-flags, posts counter-reviews, buys reviews, contacts the reviewer or asks for a password. Google Business Profile manager access is optional and agreed separately ([details](https://www.reviewell.com/add-us-as-manager)). Example cases on the website are labelled as illustrative until real, anonymised cases are published with client permission. See [how we assess cases](https://www.reviewell.com/how-we-assess-cases).
 
 ## Website and client workspace
 
-The commercial website is live at [reviewell.com](https://www.reviewell.com). The [client workspace](https://www.reviewell.com/dashboard) requires an account. The [public website tour](DEMO.md) explains the intake, evidence guide and process pages without using a customer's records.
+The website is live at [reviewell.com](https://www.reviewell.com) in English, with a Dutch version at [reviewell.com/nl](https://www.reviewell.com/nl). Clients follow their case through a signed link in their email; the [workspace](https://www.reviewell.com/dashboard) requires sign-in. The [public website tour](DEMO.md) walks through the public pages without using any customer's records.
 
-This public organisation contains product and collaboration materials. Product source and customer information remain private. For business enquiries, use the website or [info@reviewell.com](mailto:info@reviewell.com). For technical collaboration, see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Product source and customer information remain private. For business enquiries, use the website or [info@reviewell.com](mailto:info@reviewell.com). For technical collaboration, see [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+Reviewell BV · Doornstraat 76, 8200 Bruges, Belgium · KBO/BTW BE 1012.058.705. Reviewell is independent and not affiliated with Google, Trustpilot or Airbnb.

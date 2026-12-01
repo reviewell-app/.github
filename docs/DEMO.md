@@ -2,44 +2,44 @@
 
 [Organisation home](https://github.com/reviewell-app) · [Open website](https://www.reviewell.com)
 
-Explore three actual public views of the current Reviewell website. This is a guided overview of the commercial website and process; the client workspace redirects to sign-in. No account is needed for this tour.
+A five-minute tour of the public Reviewell website. No account is needed, and the tour stops before anything is sent.
 
 ## Example context
 
-An entirely fictional business, **Example Harbour Café**, has found a review it wants to understand before deciding what to do. The review URL and underlying facts have not been established.
+An entirely fictional business, **Example Harbour Café**, has a one-star review from someone it cannot find in its booking records. It wants to know whether the review can be removed before deciding anything. A missing booking record alone does not prove a review is fake — that is exactly what the free check assesses.
 
-The tour stops before sending a case. It demonstrates the public interaction and information architecture, not a completed removal or a working customer dossier.
+## 1. Scan the profile
 
-## 1. Identify the issue
+[Open the free review scan →](https://www.reviewell.com/review-scan)
 
-[Open the intake view →](https://www.reviewell.com/#check)
+Type a real business name to see how the scan lists negative Google reviews, flags possible policy signals and estimates the rating without them.
 
-You will see content categories including Google reviews, profiles or websites, photos/video/AI and personal data. Select a category to see how the intake adapts. The public form allows a starting point without a URL.
+**What to notice:** the scan is a first signal, not a decision. The page says so, and a specialist checks every review before anything is filed.
 
-For the fictional café, select **Google review**, leave the optional URL blank and use **Continue** to inspect the context step. If you type an example, use fictional details. Do not press the final send button during the tour.
+## 2. Start a check
 
-**What to notice:** the workflow starts with classification and context; no platform action takes place merely because a category was selected.
+[Open the intake →](https://www.reviewell.com/#check)
 
-## 2. Understand what evidence means
+Choose **Google**, **Trustpilot** or **Airbnb**, then either paste a review link or use **Find it for me** to pick the business and review. For the café, use fictional details and **do not press the final send button**.
 
-[Open the evidence guide →](https://www.reviewell.com/evidence-guide)
+**What to notice:** the form asks for context and lists anything missing instead of failing silently; there is no account, password or payment at this step.
 
-Explore the guidance on gathering relevant information. For the café example, distinguish what is known from what the business believes. Missing context is an open question, not proof of a policy breach.
+## 3. Understand the promise
 
-**What to notice:** a useful case record needs the original content, context and relevant supporting material. The public GitHub repository is not an evidence upload channel.
+[Open pricing →](https://www.reviewell.com/pricing) · [How it works →](https://www.reviewell.com/how-it-works)
 
-## 3. Follow the proposed process
+Read how a fixed price is agreed before work starts, why the invoice only follows two removal checks 24 hours apart, and how the 30-day re-post guarantee works.
 
-[Open the process view →](https://www.reviewell.com/how-it-works)
+**What to notice:** an assessment, a filed request and a confirmed removal are different stages, and the price only becomes due at the last one.
 
-Read how a case moves from description and assessment to preparation and follow-up. Compare that process with the [product brief](PRODUCT.md).
+## 4. See how cases are assessed
 
-**What to notice:** an assessment, a proposed action and an outcome are different stages. A person should understand which stage their case has reached and what the next step is.
+[Open how we assess cases →](https://www.reviewell.com/how-we-assess-cases) · [Review extortion →](https://www.reviewell.com/google-review-extortion)
+
+Compare a suspected fake review, exposed personal information, a conflict of interest and genuine criticism. Only the first three can be a removal ground.
 
 ## Where the public tour ends
 
-[The client workspace](https://www.reviewell.com/dashboard) currently requires sign-in. The tour does not grant access to customer accounts, demonstrate a private customer's case or verify production readiness of account, payment or platform integrations.
+The client workspace requires a signed case link or sign-in. The tour does not show a real customer's case and does not verify payment or platform integrations. For a real enquiry, use [reviewell.com](https://www.reviewell.com). For technical collaboration, see the [contribution guide](../CONTRIBUTING.md).
 
-For a real service enquiry or Google review check, use [Reviewell's official website](https://reviewell.com). For technical collaboration, start with the [contribution guide](../CONTRIBUTING.md).
-
-Public routes and the workspace sign-in requirement were checked on 22 October 2026.
+Public routes in this tour were checked on 1 December 2026.

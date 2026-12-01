@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Check a review or ask about a case
+    url: https://www.reviewell.com/#check
+    about: Review checks, existing cases and business enquiries go through the website — never post case details on GitHub.
   - name: Private security report
     url: https://github.com/reviewell-app/.github/security/advisories/new
     about: Report vulnerabilities privately; do not include them in public issues.

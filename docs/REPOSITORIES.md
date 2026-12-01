@@ -1,15 +1,13 @@
 # Repository map
 
-Reviewell's public GitHub presence contains product information, the public website tour, brand assets and collaboration guidance.
-
-| Resource | Public location |
-| :--- | :--- |
-| Organisation profile and shared resources | [reviewell-app/.github](https://github.com/reviewell-app/.github) |
-| Product direction | [Product brief](PRODUCT.md) |
-| Public website walkthrough | [Preview tour](DEMO.md) |
+| Repository | Visibility | What it holds |
+| :--- | :--- | :--- |
+| [reviewell-app/.github](https://github.com/reviewell-app/.github) | Public | Organisation profile, brand assets, product overview, website tour and shared contribution, security and support guidance |
+| [reviewell-app/reviewell-ai-search-optimization](https://github.com/reviewell-app/reviewell-ai-search-optimization) | Public | AI-search (AEO/GEO) visibility prototype, technical audit tooling for reviewell.com and certification materials. Status and limits are documented in its own README |
+| Reviewell application | Private | The reviewell.com website, client workspace and staff tooling. Not public |
 
 ## Product source and ownership
 
-Product source remains private in its current repository. This public documentation does not expose customer data or grant access to the client workspace.
+The application source stays private because it is tied to customer cases, payments and platform integrations. This public organisation never contains customer data and does not grant access to the client workspace.
 
-The current organisation publishes the public materials. Any transfer of the private application should be planned together with its deployment and integration ownership: hosting, authentication redirects, environment variables, Actions, webhooks, secrets and installed apps need to remain correctly connected. A profile update is not a repository migration.
+Moving the private application into this organisation should be planned together with its deployment and integration ownership: hosting, authentication redirects, environment variables, Actions, webhooks, secrets and installed apps need to stay correctly connected. A profile update is not a repository migration.
