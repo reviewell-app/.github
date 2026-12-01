@@ -21,9 +21,9 @@ Genuine criticism — even harsh — is not a removal ground. When there's no re
 
 ### Pricing
 
-| | |
+| Option | Price (excl. VAT) |
 | :--- | :--- |
-| **Standard** | **From €99** per removed review, excl. VAT — fixed and agreed upfront |
+| **Standard** | **From €99** per removed review — fixed and agreed upfront |
 | **Several reviews** | −20% per review from 5 reviews in one request |
 | **Urgent** | +€49 per review — filed the same business day (requests before 15:00) |
 | **Complex** | Quoted upfront — still one fixed price, still only due after removal |
